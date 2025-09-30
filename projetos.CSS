@@ -1,0 +1,44 @@
+body {
+    color: white;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;  
+}
+
+ul {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    align-items: center;
+    padding: 16px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+
+h1{
+    color:green;
+    text-align: justify;
+    text-align: center;
+    background-color: white;
+}
+header{
+    text-align: center;
+}
+p {
+    text-align: justify;
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    border-bottom: 5px;  
+}
+
+.contanier {
+    padding: 0px 50px;
+}
+
+nav a:hover {
+    color: #5bbe42;
+}
